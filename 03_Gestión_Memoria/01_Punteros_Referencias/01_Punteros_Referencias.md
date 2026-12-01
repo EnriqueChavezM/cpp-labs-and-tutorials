@@ -28,7 +28,7 @@ Cuando creas una variable regular como `int x = 42;`, la computadora almacena el
     char *pc;   // Puntero a un carácter
     ```
 
-    > [!WARMING]
+    > [!WARNING]
     > El asterisco se asocia a la variable que se está declarando, no al tipo de dato. Si escribes `int *i, j;`, la variable `i` es un puntero a entero, pero `j` es un entero normal.
 
 2. **Operador de Dirección (`&`):** Permite obtener la dirección de memoria de una variable existente.
